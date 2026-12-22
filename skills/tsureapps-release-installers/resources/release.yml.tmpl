@@ -1,0 +1,69 @@
+name: Build and Release {{APP_NAME}}
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Tag de la release (ej. v1.0.0)'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Reemplaza o ajusta la compilacion segun el stack del proyecto:
+      # - C/Make + Zig: mlugg/setup-zig@v2 + make all
+      # - Go: actions/setup-go@v5 + GOOS=linux/windows go build
+      # - Bun: oven-sh/setup-bun@v2 + bun build --compile
+      - name: Build Linux and Windows binaries
+        run: |
+          mkdir -p dist
+          # Debe generar:
+          #   dist/{{BIN_NAME}}-linux-x86_64
+          #   dist/{{BIN_NAME}}-windows-x86_64.exe
+          make all
+          ls -lh dist/
+
+      - name: Prepare release assets and SHA256SUMS
+        run: |
+          cp docs/install.sh dist/install.sh
+          cp docs/install.ps1 dist/install.ps1
+          (
+            cd dist
+            sha256sum {{BIN_NAME}}-linux-x86_64 {{BIN_NAME}}-windows-x86_64.exe install.sh install.ps1 > SHA256SUMS.txt
+          )
+          cat dist/SHA256SUMS.txt
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
+        run: |
+          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release upload "$RELEASE_TAG" \
+              dist/{{BIN_NAME}}-linux-x86_64 \
+              dist/{{BIN_NAME}}-windows-x86_64.exe \
+              dist/install.sh \
+              dist/install.ps1 \
+              dist/SHA256SUMS.txt \
+              --clobber
+          else
+            gh release create "$RELEASE_TAG" \
+              dist/{{BIN_NAME}}-linux-x86_64 \
+              dist/{{BIN_NAME}}-windows-x86_64.exe \
+              dist/install.sh \
+              dist/install.ps1 \
+              dist/SHA256SUMS.txt \
+              --title "{{APP_NAME}} ${RELEASE_TAG}" \
+              --generate-notes
+          fi
