@@ -22,6 +22,14 @@ _Aplicaciones nativas, ligeras y multiplataforma para tu escritorio en Linux y W
 | Aplicación | Tipo | Descripción | Web / Docs |
 | :--- | :--- | :--- | :--- |
 | [**Pochy**](https://github.com/TsureAPPS/Pochy) | `Escritorio` · `Linux` · `Windows` · `Multiplataforma` | Mini aplicación ultraligera y multiplataforma (Linux y Windows) para colocar GIFs animados o imágenes flotando sobre tu escritorio con transparencia real y click-through. | [Ver sitio](https://tsureapps.github.io/Pochy/) |
+
+#### Extensiones y plugins
+
+_Complementos ligeros para navegadores, editores y entornos de trabajo._
+
+| Aplicación | Tipo | Descripción | Web / Docs |
+| :--- | :--- | :--- | :--- |
+| [**ClaudToMachine**](https://github.com/TsureAPPS/ClaudToMachine) | `Extensión` · `CLI` · `Linux` · `Windows` · `Multiplataforma` | Puente local entre Chrome y tu terminal (Bun + React Ink) para ejecutar comandos [CTM:RUN] de Claude y devolver la salida al chat. | [Ver sitio](https://tsureapps.github.io/ClaudToMachine/) |
 <!-- REPOS_TABLE:END -->
 
 ---
