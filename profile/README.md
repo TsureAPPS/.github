@@ -15,7 +15,13 @@ Explora el catálogo interactivo con búsqueda y filtros en [**tsureapps.github.
 ### Aplicaciones y repositorios
 
 <!-- REPOS_TABLE:START -->
-_No hay aplicaciones públicas listadas actualmente._
+#### Aplicaciones de escritorio
+
+_Aplicaciones nativas, ligeras y multiplataforma para tu escritorio en Linux y Windows._
+
+| Aplicación | Tipo | Descripción | Web / Docs |
+| :--- | :--- | :--- | :--- |
+| [**Pochy**](https://github.com/TsureAPPS/Pochy) | `Escritorio` · `Linux` · `Windows` · `Multiplataforma` | Mini aplicación ultraligera y multiplataforma (Linux y Windows) para colocar GIFs animados o imágenes flotando sobre tu escritorio con transparencia real y click-through. | [Ver sitio](https://tsureapps.github.io/Pochy/) |
 <!-- REPOS_TABLE:END -->
 
 ---
