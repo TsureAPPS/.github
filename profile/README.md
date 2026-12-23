@@ -29,6 +29,7 @@ _Complementos ligeros para navegadores, editores y entornos de trabajo._
 
 | Aplicación | Tipo | Descripción | Web / Docs |
 | :--- | :--- | :--- | :--- |
+| [**AgyPluginAutoentry**](https://github.com/TsureAPPS/AgyPluginAutoentry) | `Plugin` · `CLI` · `Linux` · `Utilidad` | Plugin nativo para Antigravity CLI (agy) en Ubuntu: monitor de cuota con avisos con holgura, Auto-Accept por tiempo/sesión y reemplazo zenity para ask_question. | [Ver sitio](https://tsureapps.github.io/AgyPluginAutoentry/) |
 | [**ClaudToMachine**](https://github.com/TsureAPPS/ClaudToMachine) | `Extensión` · `CLI` · `Linux` · `Windows` · `Multiplataforma` | Puente local entre Chrome y tu terminal (Bun + React Ink) para ejecutar comandos [CTM:RUN] de Claude y devolver la salida al chat. | [Ver sitio](https://tsureapps.github.io/ClaudToMachine/) |
 <!-- REPOS_TABLE:END -->
 

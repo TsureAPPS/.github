@@ -1,7 +1,7 @@
 {
   "org": "TsureAPPS",
-  "generatedAt": "2026-12-23T13:05:18.584Z",
-  "count": 2,
+  "generatedAt": "2026-12-23T20:48:19.985Z",
+  "count": 3,
   "categories": [
     {
       "id": "desktop-apps",
@@ -15,7 +15,7 @@
       "label": "Extensiones y plugins",
       "description": "Complementos ligeros para navegadores, editores y entornos de trabajo.",
       "order": 5,
-      "count": 1
+      "count": 2
     }
   ],
   "repos": [
@@ -54,6 +54,42 @@
       "stars": 0,
       "forks": 0,
       "pushedAt": "2026-12-22T16:18:17Z",
+      "license": "MIT"
+    },
+    {
+      "id": 1509221485,
+      "name": "AgyPluginAutoentry",
+      "description": "Plugin nativo para Antigravity CLI (agy) en Ubuntu: monitor de cuota con avisos con holgura, Auto-Accept por tiempo/sesión y reemplazo zenity para ask_question.",
+      "htmlUrl": "https://github.com/TsureAPPS/AgyPluginAutoentry",
+      "homepage": "https://tsureapps.github.io/AgyPluginAutoentry/",
+      "hasPages": true,
+      "pagesUrl": "https://tsureapps.github.io/AgyPluginAutoentry/",
+      "language": "Python",
+      "topics": [
+        "agy",
+        "antigravity",
+        "cli",
+        "linux",
+        "mcp",
+        "plugin",
+        "tsureapps",
+        "ubuntu"
+      ],
+      "category": {
+        "id": "extensions",
+        "label": "Extensiones y plugins",
+        "description": "Complementos ligeros para navegadores, editores y entornos de trabajo.",
+        "order": 5
+      },
+      "types": [
+        "plugin",
+        "cli",
+        "linux",
+        "utility"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-23T20:47:48Z",
       "license": "MIT"
     },
     {
